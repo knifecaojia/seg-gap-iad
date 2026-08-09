@@ -21,7 +21,7 @@ We measure the gap across **5 benchmarks (225 categories)** and **3 method famil
 
 ```bash
 # 1. Clone
-git clone https://github.com/<user>/segmentation-gap-iad.git
+git clone https://github.com/knifecaojia/seg-gap-iad.git
 cd segmentation-gap-iad
 
 # 2. Install dependencies
@@ -136,7 +136,7 @@ HuggingFace and let you skip Steps 3–5 and go straight to evaluation/analysis:
 ```bash
 # Install hf CLI: pip install huggingface_hub
 # Download into ./outputs/ (this is the default path the scripts expect)
-hf download <hf-user>/seg-gap-iad-data --repo-type dataset --local-dir outputs
+hf download knifeandcj/seg-gap-iad-data --repo-type dataset --local-dir outputs
 # The dataset ships as part-NNNNN.zip + manifest.json. Unzip every part into the
 # same target dir; they reconstruct the full outputs/ tree. Verify with manifest.json.
 ```
