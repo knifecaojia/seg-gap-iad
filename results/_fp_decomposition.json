@@ -1,0 +1,12 @@
+{
+  "baseline_f1": 0.39915017925906254,
+  "oracle_remove_halo_fp_f1": 0.5460490463215258,
+  "oracle_remove_bg_fp_f1": 0.4266855926188786,
+  "oracle_perfect_precision_f1": 0.5989240884638374,
+  "fp_halo_pct": 80.65286624203821,
+  "fp_bg_pct": 19.347133757961785,
+  "n_tp": 1503,
+  "n_fn": 2013,
+  "n_fp_halo": 2026,
+  "n_fp_bg": 486
+}

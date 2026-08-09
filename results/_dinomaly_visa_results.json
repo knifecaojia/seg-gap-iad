@@ -1,0 +1,16 @@
+{
+  "dataset": "visa",
+  "method": "dinomaly",
+  "n_cats": 12,
+  "macro_P_AUROC": 0.7393,
+  "macro_P_F1max": 0.0454,
+  "macro_gap": 0.694,
+  "halo_metrics": {
+    "E_H/E_D_mean": 1.012,
+    "E_H/E_D_std": 0.056,
+    "plateau_mean": 1.32,
+    "plateau_std": 0.09,
+    "halo_FP_share_mean": 4.8,
+    "halo_FP_share_std": 5.7
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "_comment": "Single source of truth for ALL numbers in the paper. Every number in main_short_p1.tex MUST match this file. Run consistency_check.py before every compile.",
+  "_update_rule": "To change any number: (1) update it here, (2) run gen_tables_from_numbers.py to regenerate tables, (3) run consistency_check.py to verify text, (4) fix any mismatches in .tex, (5) compile.",
+  "methods": {
+    "patchcore_wrn50_mvtec": {
+      "auroc": 0.958,
+      "f1max": 0.535,
+      "gap": 0.423,
+      "n_cats": 15,
+      "dataset": "MVTec AD"
+    },
+    "patchcore_r18_mvtec": {
+      "auroc": 0.925,
+      "f1max": 0.432,
+      "gap": 0.494,
+      "n_cats": 15,
+      "dataset": "MVTec AD"
+    },
+    "dinomaly_mvtec": {
+      "auroc": 0.967,
+      "f1max": 0.51,
+      "gap": 0.457,
+      "n_cats": 15,
+      "dataset": "MVTec AD"
+    },
+    "efficientad_mvtec": {
+      "auroc": 0.716,
+      "f1max": 0.257,
+      "gap": 0.459,
+      "n_cats": 15,
+      "dataset": "MVTec AD"
+    },
+    "patchcore_wrn50_mvtec_ad2": {
+      "auroc": 0.808,
+      "f1max": 0.143,
+      "gap": 0.664,
+      "n_cats": 8,
+      "dataset": "MVTec AD 2"
+    },
+    "patchcore_wrn50_visa": {
+      "auroc": 0.967,
+      "f1max": 0.377,
+      "gap": 0.59,
+      "n_cats": 12,
+      "dataset": "VisA"
+    },
+    "patchcore_r18_visa": {
+      "auroc": 0.975,
+      "f1max": 0.384,
+      "gap": 0.591,
+      "n_cats": 12,
+      "dataset": "VisA"
+    },
+    "patchcore_wrn50_realiad": {
+      "auroc": 0.965,
+      "f1max": 0.356,
+      "gap": 0.609,
+      "n_cats": 30,
+      "dataset": "Real-IAD"
+    },
+    "patchcore_wrn50_variety": {
+      "auroc": 0.884,
+      "f1max": 0.334,
+      "gap": 0.551,
+      "n_cats": 160,
+      "dataset": "Real-IAD Variety"
+    }
+  },
+  "lvg_macro": {
+    "mvtec": {
+      "baseline": 0.535,
+      "lvg": 0.564,
+      "delta": 0.029
+    },
+    "mvtec_ad2": {
+      "baseline": 0.143,
+      "lvg": 0.137,
+      "delta": -0.007
+    },
+    "visa": {
+      "baseline": 0.377,
+      "lvg": 0.362,
+      "delta": -0.016
+    },
+    "realiad": {
+      "baseline": 0.336,
+      "lvg": 0.351,
+      "delta": 0.015,
+      "_note": "baseline on full test set; differs from Table 1 (0.356, 800-img subset) per caption"
+    },
+    "variety": {
+      "baseline": 0.327,
+      "lvg": 0.311,
+      "delta": -0.016
+    }
+  },
+  "halo_patchcore_15cat": {
+    "halo_defect_ratio_mean": 0.866,
+    "halo_defect_ratio_std": 0.077,
+    "halo_defect_ratio_min": 0.707,
+    "halo_defect_ratio_max": 1.033,
+    "plateau_ratio_mean": 1.57,
+    "plateau_ratio_std": 0.2,
+    "fpr_normal_max_pct": 0.2,
+    "fp_halo_pct_mean": 37.7,
+    "fp_halo_pct_std": 21.0,
+    "fp_halo_pct_min": 1.3,
+    "fp_halo_pct_max": 82.5,
+    "oracle_remove_halo_delta_mean": 0.05,
+    "gap_recovery_halo_mean": 0.309,
+    "halo_dominated_categories": 4,
+    "halo_dominated_pct": 27
+  },
+  "halo_dinomaly_15cat": {
+    "halo_defect_ratio_mean": 0.885,
+    "halo_defect_ratio_std": 0.072,
+    "plateau_ratio_mean": 1.28,
+    "plateau_ratio_std": 0.13,
+    "fp_halo_pct": 95.0
+  },
+  "halo_audiojack_case": {
+    "E_defect": 17.08,
+    "E_halo": 13.93,
+    "E_background": 3.78,
+    "halo_defect_ratio": 0.829,
+    "plateau_ratio": 1.33,
+    "fpr_normal": 3e-05,
+    "fp_halo_pct": 80.7,
+    "fp_bg_pct": 19.3,
+    "oracle_remove_halo_f1": 0.546,
+    "oracle_remove_bg_f1": 0.427,
+    "baseline_f1": 0.399,
+    "energy_distribution": {
+      "_comment": "From _r3_bg_quantiles.py (80-img sample). Defect = GT-positive pixels on anomaly imgs; Background = all pixels on normal imgs.",
+      "defect": {
+        "mean": 17.08,
+        "p50": 18.57,
+        "p90": 22.58,
+        "p99": 24.94,
+        "p99.9": 25.78,
+        "max": 25.93
+      },
+      "background": {
+        "mean": 3.82,
+        "p50": 1.25,
+        "p90": 11.27,
+        "p99": 14.17,
+        "p99.9": 15.5,
+        "max": 17.91
+      },
+      "operating_threshold_p_star": 18.82,
+      "p_star_percentile_of_all_pixels": 99.89,
+      "deployment_threshold_normal_p99.9": 15.5,
+      "ratio_defect_mean_bg_mean": 4.5,
+      "ratio_bg_p99.9_defect_p50": 0.83,
+      "ratio_defect_p99_p50": 1.34
+    }
+  },
+  "sigma_ablation": {
+    "sigma0_halodef_ratio": 0.805,
+    "sigma0_plateau": 1.16,
+    "sigma4_halodef_ratio": 0.829,
+    "sigma4_plateau": 1.085,
+    "n_categories": 5,
+    "max_change_pct": 3.0
+  },
+  "halo_radius_sensitivity": {
+    "r3_fp_pct": 53.4,
+    "r5_fp_pct": 60.1,
+    "r10_fp_pct": 63.8,
+    "r15_fp_pct": 65.5
+  },
+  "gap_stats": {
+    "n_categories": 225,
+    "mean_gap": 0.556,
+    "sd_gap": 0.118,
+    "bootstrap_ci_low": 0.541,
+    "bootstrap_ci_high": 0.571,
+    "min_gap": 0.15,
+    "log_linear_r": -0.518,
+    "log_linear_r2": 0.27,
+    "dataset_balanced_r": -0.7,
+    "cluster_bootstrap_ci_low": -0.587,
+    "cluster_bootstrap_ci_high": -0.394
+  },
+  "falsified_hypotheses": {
+    "H1_becas_delta": 0.0006,
+    "H2_otsu_delta": -0.42,
+    "H3_region_delta": -0.38
+  },
+  "powerlaw_control_delta": 0.0,
+  "protocols": {
+    "f1max_method": "exact vectorized sort (no percentile approximation)",
+    "realiad_subsample": "max_imgs=800 with per-image F1max to control for prevalence shift",
+    "lvig_K": 5,
+    "lvg_sigma": 5.0,
+    "patchcore_backbone": "WideResNet-50, layers 2-3, 10% coreset, PCA-256, FAISS IVF",
+    "dinomaly_config": "ViT-B/14 with DINOv2, 8-block linear-attention decoder, 10000 iters unified multi-class",
+    "efficientad_config": "Student-teacher PDN, 20 epochs, batch_size=1, anomalib 2.6 implementation",
+    "input_size": 224,
+    "gaussian_sigma": 4
+  },
+  "per_image_f1max": {
+    "mvtec": 0.595,
+    "mvtec_ad2": 0.18,
+    "visa": 0.359,
+    "realiad": 0.361,
+    "variety": 0.363
+  },
+  "r3_fixed_threshold": {
+    "_comment": "R3 #4: deployment-realistic metrics. Threshold = p99.9 of training-normal pixel scores.",
+    "mvtec": {
+      "fixed_F1_p99.9": 0.478,
+      "fixed_IoU_p99.9": 0.325,
+      "PRO": 0.378,
+      "oracle_gap": 0.423,
+      "fixed_gap": 0.48
+    },
+    "mvtec_ad2": {
+      "fixed_F1_p99.9": 0.101,
+      "fixed_IoU_p99.9": 0.058,
+      "PRO": 0.095
+    },
+    "visa": {
+      "fixed_F1_p99.9": 0.347,
+      "fixed_IoU_p99.9": 0.225,
+      "PRO": 0.273
+    },
+    "realiad": {
+      "fixed_F1_p99.9": 0.304,
+      "fixed_IoU_p99.9": 0.183,
+      "PRO": 0.228
+    },
+    "variety": {
+      "fixed_F1_p99.9": 0.262,
+      "fixed_IoU_p99.9": 0.162,
+      "PRO": 0.214
+    }
+  },
+  "r3_boundary_ignore": {
+    "_comment": "R3 #6: annotation-boundary control on 15-cat halo subset.",
+    "f1_shift_ignore_pm2_mean": 0.016,
+    "f1_shift_ignore_pm3_mean": 0.024,
+    "f1_shift_ignore_pm5_mean": 0.046,
+    "halo_ratio_r2_mean": 0.862,
+    "halo_ratio_r3_mean": 0.836,
+    "halo_ratio_r5_mean": 0.8,
+    "halo_ratio_r8_mean": 0.769
+  },
+  "realiad_population": {
+    "_comment": "R3 #2: population alignment. Per-image F1max invariant to normal-image count.",
+    "subset_macro_P_F1max": 0.356,
+    "full_macro_P_F1max": 0.336,
+    "per_image_F1max_both": 0.361,
+    "audiojack_n_test": 3815,
+    "audiojack_n_anomaly": 1296,
+    "audiojack_n_normal": 2519
+  },
+  "r3_stats": {
+    "_comment": "From _r3_stats.py. Bootstrap CI for gap, Wilcoxon for LVG.",
+    "gap_ci": {
+      "mvtec": {
+        "mean": 0.423,
+        "ci_low": 0.359,
+        "ci_high": 0.492
+      },
+      "mvtec_ad2": {
+        "mean": 0.664,
+        "ci_low": 0.619,
+        "ci_high": 0.708
+      },
+      "visa": {
+        "mean": 0.59,
+        "ci_low": 0.488,
+        "ci_high": 0.692
+      },
+      "realiad": {
+        "mean": 0.609,
+        "ci_low": 0.576,
+        "ci_high": 0.642
+      },
+      "variety": {
+        "mean": 0.551,
+        "ci_low": 0.534,
+        "ci_high": 0.567
+      }
+    },
+    "lvg_wilcoxon": {
+      "mvtec": {
+        "mean_delta": 0.029,
+        "p": 0.0256,
+        "sig": true
+      },
+      "mvtec_ad2": {
+        "mean_delta": -0.007,
+        "p": 0.3828,
+        "sig": false
+      },
+      "visa": {
+        "mean_delta": -0.016,
+        "p": 0.1514,
+        "sig": false
+      },
+      "realiad": {
+        "mean_delta": 0.018,
+        "p": 0.0602,
+        "sig": false
+      },
+      "variety": {
+        "mean_delta": -0.016,
+        "p": 0.0,
+        "sig": true
+      }
+    }
+  },
+  "architectures": {
+    "_comment": "R3: ResNet-18 is a backbone within PatchCore, not a separate family. Three method families.",
+    "families": 3,
+    "label": "three method families (feature-embedding, reconstruction, distillation)"
+  }
+}

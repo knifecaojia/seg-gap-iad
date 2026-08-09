@@ -1,0 +1,92 @@
+{
+  "gap_bootstrap_ci": {
+    "mvtec": {
+      "n": 15,
+      "mean": 0.4230043875611829,
+      "ci_low": 0.3594278518692789,
+      "ci_high": 0.492477692663462,
+      "ci_str": "[0.359, 0.492]"
+    },
+    "mvtec_ad2": {
+      "n": 8,
+      "mean": 0.6642564066763073,
+      "ci_low": 0.6187743316138724,
+      "ci_high": 0.7075894946811646,
+      "ci_str": "[0.619, 0.708]"
+    },
+    "realiad": {
+      "n": 30,
+      "mean": 0.6091240242312652,
+      "ci_low": 0.5763594400063331,
+      "ci_high": 0.6424917400998195,
+      "ci_str": "[0.576, 0.642]"
+    },
+    "variety": {
+      "n": 160,
+      "mean": 0.5506287951983635,
+      "ci_low": 0.5341380841361039,
+      "ci_high": 0.5669097536569933,
+      "ci_str": "[0.534, 0.567]"
+    },
+    "visa": {
+      "n": 12,
+      "mean": 0.59022270792587,
+      "ci_low": 0.4877180073505611,
+      "ci_high": 0.6923759885616734,
+      "ci_str": "[0.488, 0.692]"
+    }
+  },
+  "lvg_wilcoxon": {
+    "mvtec": {
+      "n": 15,
+      "mean_delta": 0.02892163333899555,
+      "wilcoxon_stat": 21.0,
+      "wilcoxon_p": 0.02557373046875,
+      "ttest_p": 0.036963199328968285,
+      "significant_at_0.05": true,
+      "holm_adjusted_p": 0.102294921875,
+      "significant_holm_0.05": false
+    },
+    "mvtec_ad2": {
+      "n": 8,
+      "mean_delta": -0.006557316009118009,
+      "wilcoxon_stat": 11.0,
+      "wilcoxon_p": 0.3828125,
+      "ttest_p": 0.23601586293401527,
+      "significant_at_0.05": false,
+      "holm_adjusted_p": 0.3828125,
+      "significant_holm_0.05": false
+    },
+    "visa": {
+      "n": 12,
+      "mean_delta": -0.015519567736699455,
+      "wilcoxon_stat": 20.0,
+      "wilcoxon_p": 0.1513671875,
+      "ttest_p": 0.10254135211065254,
+      "significant_at_0.05": false,
+      "holm_adjusted_p": 0.302734375,
+      "significant_holm_0.05": false
+    },
+    "realiad": {
+      "n": 19,
+      "mean_delta": 0.018490911196151556,
+      "wilcoxon_stat": 48.0,
+      "wilcoxon_p": 0.060207366943359375,
+      "ttest_p": 0.11997535970550476,
+      "significant_at_0.05": false,
+      "holm_adjusted_p": 0.18062210083007812,
+      "significant_holm_0.05": false
+    },
+    "variety": {
+      "n": 160,
+      "mean_delta": -0.015745868161955466,
+      "wilcoxon_stat": 2283.0,
+      "wilcoxon_p": 1.4201713791477475e-12,
+      "ttest_p": 4.902889432733028e-13,
+      "significant_at_0.05": true,
+      "holm_adjusted_p": 7.100856895738737e-12,
+      "significant_holm_0.05": true
+    }
+  },
+  "_holm_note": "Holm-Bonferroni applied to 5 Wilcoxon tests. Grid search infeasible (225x16 too slow); fixed-config with correction."
+}
